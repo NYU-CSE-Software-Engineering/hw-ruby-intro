@@ -1,8 +1,8 @@
 source 'http://rubygems.org'
 
-ruby '~> 3.3', '>= 3.3.8'
+ruby '~> 4.0'
 
-gem 'rspec',    '~> 3.13'
-gem 'cucumber', '~> 9.2'
+gem 'rspec'
+gem 'cucumber'
 
-gem 'byebug', '~> 12.0'
+gem 'byebug'
