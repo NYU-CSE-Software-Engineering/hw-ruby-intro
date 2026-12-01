@@ -5,6 +5,7 @@ RUN gem install bundler
 WORKDIR /app
 
 COPY Gemfile /app/
+COPY Gemfile.lock /app/
 COPY lib/ /app/lib/
 COPY spec/ /app/spec/
 COPY ./run_specs.sh /app/

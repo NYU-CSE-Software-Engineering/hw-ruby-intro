@@ -84,9 +84,9 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  byebug
-  cucumber
-  rspec
+  byebug (~> 13.0)
+  cucumber (~> 12.0)
+  rspec (~> 3.13)
 
 CHECKSUMS
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
