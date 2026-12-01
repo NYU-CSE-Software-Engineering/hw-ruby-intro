@@ -59,7 +59,7 @@ command!
 docker build -t hw-ruby-intro:latest .
 ```
 
-The process will download a number of required files, including Ruby 3.3.8. Once the downloads are completed, you will 
+The process will download a number of required files, including Ruby 4.0.10. Once the downloads are completed, you will 
 see that it also copied your `lib`, and `spec` directories, the `Gemfile`, and our `run_specs.sh` script (perhaps you can
 guess what that does...).
 
@@ -75,7 +75,7 @@ For the purposes of our shell, we will run it in an interactive terminal mode, a
 
 ## 1. Arrays, Hashes, and Enumerables
 
-Check the [Ruby 3.x syntax documentation](https://docs.ruby-lang.org/en/3.0/) on `Array`, `Hash` and `Enumerable` as 
+Check the [Ruby 4.x syntax documentation](https://docs.ruby-lang.org/en/4.0/) on `Array`, `Hash` and `Enumerable` as 
 they could help tremendously with these exercises. Various Ruby cheatsheets are also helpful as a quick reference! 
 Although Ruby supports looping constructs like 'for' and 'while', consider using block syntax with each for a more 
 idiomatic use of Ruby. :-)
